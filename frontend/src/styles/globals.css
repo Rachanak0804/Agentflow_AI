@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-slate-100 font-sans antialiased;
+    background-color: #090D16;
+    color: #F1F5F9;
+  }
+}
+
+/* Custom Glassmorphic Cards & Panels */
+.glass-panel {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card {
+  background: rgba(19, 29, 51, 0.6);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.2s ease-in-out;
+}
+
+.glass-card:hover {
+  border-color: rgba(99, 102, 241, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090D16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* React Flow Dark Styling */
+.react-flow__renderer {
+  background-color: #090D16 !important;
+}
+
+.react-flow__handle {
+  width: 10px !important;
+  height: 10px !important;
+  background-color: #6366F1 !important;
+  border: 2px solid #090D16 !important;
+}
+
+.react-flow__edge-path {
+  stroke: #4F46E5 !important;
+  stroke-width: 2 !important;
+}
+
+.react-flow__controls button {
+  background: #131D33 !important;
+  border-bottom: 1px solid #1E293B !important;
+  color: #94A3B8 !important;
+}
+
+.react-flow__controls button:hover {
+  background: #1E293B !important;
+  color: #FFFFFF !important;
+}
+
+.react-flow__minimap {
+  background: #0F172A !important;
+  border: 1px solid #1E293B !important;
+  border-radius: 8px !important;
+}
